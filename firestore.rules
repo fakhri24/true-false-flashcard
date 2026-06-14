@@ -1,0 +1,50 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email == "admin@gmail.com";
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // ─── /users/{userId} ─────────────────────────────────────────────────────
+    match /users/{userId} {
+      allow read: if isAdmin() || isOwner(userId);
+      allow create: if isOwner(userId);
+      allow update: if isOwner(userId);
+      allow delete: if false;
+    }
+
+    // ─── /decks/{deckId} ─────────────────────────────────────────────────────
+    // TEMPORARY: Allow authenticated writes for initial seeding.
+    // Revert to write: if false after first login triggers seeding.
+    match /decks/{deckId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+
+      match /cards/{cardId} {
+        allow read: if true;
+        allow write: if request.auth != null;
+      }
+    }
+
+    // ─── /sessions/{sessionId} ───────────────────────────────────────────────
+    match /sessions/{sessionId} {
+      allow list: if isAdmin();
+      allow get: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow create: if isSignedIn()
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.userEmail.lower() == request.auth.token.email.lower();
+      allow update: if false;
+      allow delete: if false;
+    }
+  }
+}

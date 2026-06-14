@@ -1,0 +1,766 @@
+{
+  "topics": [
+    {
+      "id": "sudut-berelasi-trigonometri",
+      "title": "Sudut Berelasi Trigonometri",
+      "description": "Materi tentang aturan kuadran, relasi sudut, dan sudut negatif.",
+      "decks": [
+        {
+          "id": "aturan-kuadran-sudut",
+          "title": "Aturan Kuadran (Posisi Sudut)",
+          "description": "Tentukan posisi kuadran dari suatu sudut dalam satuan derajat.",
+          "category": "Matematika",
+          "difficulty": "Mudah",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Sudut $300^\\circ$ berada di Kuadran III.",
+              "isTrue": false,
+              "explanation": "Sudut $300^\\circ$ berada di antara $270^\\circ$ dan $360^\\circ$, sehingga sudut tersebut berada di Kuadran IV, bukan Kuadran III."
+            },
+            {
+              "id": "card_2",
+              "statement": "Sudut $150^\\circ$ berada di Kuadran II.",
+              "isTrue": true,
+              "explanation": "Sudut $150^\\circ$ berada di antara $90^\\circ$ dan $180^\\circ$, yang merupakan wilayah dari Kuadran II."
+            },
+            {
+              "id": "card_3",
+              "statement": "Sudut $250^\\circ$ berada di Kuadran III.",
+              "isTrue": true,
+              "explanation": "Wilayah Kuadran III terbentang dari $180^\\circ$ hingga $270^\\circ$. Karena $250^\\circ$ berada di rentang tersebut, pernyataan ini benar."
+            },
+            {
+              "id": "card_4",
+              "statement": "Sudut $85^\\circ$ berada di Kuadran II.",
+              "isTrue": false,
+              "explanation": "Sudut $85^\\circ$ berada di antara $0^\\circ$ dan $90^\\circ$, sehingga sudut tersebut berada di Kuadran I, bukan Kuadran II."
+            },
+            {
+              "id": "card_5",
+              "statement": "Sudut $350^\\circ$ berada di Kuadran I.",
+              "isTrue": false,
+              "explanation": "Sudut $350^\\circ$ berada di antara $270^\\circ$ dan $360^\\circ$, sehingga berada di Kuadran IV."
+            }
+          ]
+        },
+        {
+          "id": "aturan-kuadran-tanda",
+          "title": "Aturan Kuadran (Positif/Negatif)",
+          "description": "Tentukan nilai positif atau negatif dari suatu fungsi trigonometri berdasarkan kuadrannya.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Nilai dari $\\sin 240^\\circ$ bernilai negatif.",
+              "isTrue": true,
+              "explanation": "Sudut $240^\\circ$ berada di Kuadran III. Di Kuadran III, hanya tangen dan cotangen yang bernilai positif, sehingga nilai sinus adalah negatif."
+            },
+            {
+              "id": "card_2",
+              "statement": "Nilai dari $\\cos 120^\\circ$ bernilai positif.",
+              "isTrue": false,
+              "explanation": "Sudut $120^\\circ$ berada di Kuadran II. Di Kuadran II, hanya sinus dan cosecan yang bernilai positif. Oleh karena itu, nilai kosinus harusnya negatif."
+            },
+            {
+              "id": "card_3",
+              "statement": "Nilai dari $\\tan 315^\\circ$ bernilai negatif.",
+              "isTrue": true,
+              "explanation": "Sudut $315^\\circ$ berada di Kuadran IV. Di Kuadran IV, fungsi tangen bernilai negatif (hanya kosinus dan secan yang positif)."
+            },
+            {
+              "id": "card_4",
+              "statement": "Nilai dari $\\sin 150^\\circ$ bernilai negatif.",
+              "isTrue": false,
+              "explanation": "Sudut $150^\\circ$ berada di Kuadran II. Di Kuadran II, fungsi sinus selalu bernilai positif."
+            },
+            {
+              "id": "card_5",
+              "statement": "Nilai dari $\\cos 300^\\circ$ bernilai positif.",
+              "isTrue": true,
+              "explanation": "Sudut $300^\\circ$ berada di Kuadran IV. Sesuai aturan kuadran (ALL-SIN-TAN-COS), di Kuadran IV nilai kosinus bernilai positif."
+            }
+          ]
+        },
+        {
+          "id": "relasi-horizontal",
+          "title": "Relasi Horizontal Trigonometri",
+          "description": "Menggunakan relasi sumbu horizontal (180° dan 360°) di mana nama fungsi trigonometri tetap.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Berlaku hubungan $\\tan 135^\\circ = 1$.",
+              "isTrue": false,
+              "explanation": "Menggunakan relasi horizontal Kuadran II: $\\tan(180^\\circ - 45^\\circ) = -\\tan 45^\\circ$. Karena $\\tan 45^\\circ = 1$, maka $\\tan 135^\\circ = -1$, bukan $1$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Berlaku hubungan $\\sin 150^\\circ = \\sin 30^\\circ$.",
+              "isTrue": true,
+              "explanation": "Di Kuadran II, sinus bernilai positif. Menggunakan relasi horizontal: $\\sin(180^\\circ - 30^\\circ) = \\sin 30^\\circ$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Berlaku hubungan $\\cos 210^\\circ = \\cos 30^\\circ$.",
+              "isTrue": false,
+              "explanation": "Sudut $210^\\circ$ ada di Kuadran III (kosinus negatif). Relasi horizontalnya: $\\cos(180^\\circ + 30^\\circ) = -\\cos 30^\\circ$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Berlaku hubungan $\\tan 225^\\circ = \\tan 45^\\circ$.",
+              "isTrue": true,
+              "explanation": "Sudut $225^\\circ$ ada di Kuadran III, di mana tangen positif. $\\tan(180^\\circ + 45^\\circ) = \\tan 45^\\circ$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Berlaku hubungan $\\sin 330^\\circ = -\\sin 30^\\circ$.",
+              "isTrue": true,
+              "explanation": "Sudut $330^\\circ$ berada di Kuadran IV (sinus negatif). Relasi horizontalnya: $\\sin(360^\\circ - 30^\\circ) = -\\sin 30^\\circ$."
+            }
+          ]
+        },
+        {
+          "id": "relasi-vertikal",
+          "title": "Relasi Vertikal Trigonometri",
+          "description": "Menggunakan relasi sumbu vertikal (90° dan 270°) di mana fungsi berubah menjadi ko-fungsinya (sin <-> cos, tan <-> cot).",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Berlaku hubungan $\\tan(90^\\circ - 30^\\circ) = \\tan 30^\\circ$.",
+              "isTrue": false,
+              "explanation": "Pada relasi vertikal ($90^\\circ$), fungsi tangen berubah menjadi cotangen. Seharusnya $\\tan(90^\\circ - 30^\\circ) = \\cot 30^\\circ$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Berlaku hubungan $\\sin(90^\\circ + 45^\\circ) = \\cos 45^\\circ$.",
+              "isTrue": true,
+              "explanation": "Sudut $(90^\\circ + x)$ berada di Kuadran II, di mana sinus awal bernilai positif. Fungsi $\\sin$ berubah menjadi $\\cos$, sehingga $\\sin(90^\\circ + 45^\\circ) = \\cos 45^\\circ$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Berlaku hubungan $\\cos(270^\\circ - 60^\\circ) = \\sin 60^\\circ$.",
+              "isTrue": false,
+              "explanation": "Sudut $(270^\\circ - 60^\\circ)$ berada di Kuadran III, di mana kosinus bernilai negatif. Maka seharusnya $\\cos(270^\\circ - 60^\\circ) = -\\sin 60^\\circ$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Berlaku hubungan $\\sin(270^\\circ + 30^\\circ) = -\\cos 30^\\circ$.",
+              "isTrue": true,
+              "explanation": "Sudut $(270^\\circ + x)$ berada di Kuadran IV, sinus awal bernilai negatif and fungsi $\\sin$ berubah menjadi $\\cos$. Sehingga $\\sin(270^\\circ + 30^\\circ) = -\\cos 30^\\circ$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Berlaku hubungan $\\cos(90^\\circ - 45^\\circ) = \\sin 45^\\circ$.",
+              "isTrue": true,
+              "explanation": "Ini adalah relasi sudut komplemen di Kuadran I. Kosinus berubah menjadi sinus dan nilainya tetap positif: $\\cos(90^\\circ - 45^\\circ) = \\sin 45^\\circ$."
+            }
+          ]
+        },
+        {
+          "id": "sudut-negatif",
+          "title": "Trigonometri Sudut Negatif",
+          "description": "Menentukan nilai perbandingan trigonometri dengan arah putaran sudut negatif (searah jarum jam).",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Berlaku hubungan $\\cos(-60^\\circ) = \\cos 60^\\circ$.",
+              "isTrue": true,
+              "explanation": "Fungsi kosinus merupakan fungsi genap, yang berarti $\\cos(-x) = \\cos x$. Jadi, $\\cos(-60^\\circ) = \\cos 60^\\circ$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Berlaku hubungan $\\sin(-45^\\circ) = \\sin 45^\\circ$.",
+              "isTrue": false,
+              "explanation": "Fungsi sinus adalah fungsi ganjil, sehingga $\\sin(-x) = -\\sin x$. Seharusnya $\\sin(-45^\\circ) = -\\sin 45^\\circ$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Berlaku hubungan $\\tan(-30^\\circ) = -\\tan 30^\\circ$.",
+              "isTrue": true,
+              "explanation": "Fungsi tangen adalah fungsi ganjil, sehingga nilai dari $\\tan(-x) = -\\tan x$. Oleh karena itu, $\\tan(-30^\\circ) = -\\tan 30^\\circ$ adalah benar."
+            },
+            {
+              "id": "card_4",
+              "statement": "Berlaku hubungan $\\sec(-60^\\circ) = -\\sec 60^\\circ$.",
+              "isTrue": false,
+              "explanation": "Karena secan adalah kebalikan dari kosinus (yang merupakan fungsi genap), maka $\\sec(-x) = \\sec x$. Seharusnya $\\sec(-60^\\circ) = \\sec 60^\\circ$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Berlaku hubungan $\\csc(-45^\\circ) = -\\csc 45^\\circ$.",
+              "isTrue": true,
+              "explanation": "Cosecan adalah kebalikan dari sinus (yang merupakan fungsi ganjil). Sifatnya sama, $\\csc(-x) = -\\csc x$. Jadi $\\csc(-45^\\circ) = -\\csc 45^\\circ$."
+            }
+          ]
+        },
+        {
+          "id": "sudut-lebih-360-posisi",
+          "title": "Sudut Lebih dari 360° (Posisi Sudut)",
+          "description": "Menyederhanakan sudut yang putarannya lebih dari 360° ke posisi sudut dasarnya (sudut koterminal).",
+          "category": "Matematika",
+          "difficulty": "Mudah",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Sudut $420^\\circ$ koterminal (memiliki posisi yang sama) dengan sudut $60^\\circ$.",
+              "isTrue": true,
+              "explanation": "Satu putaran penuh adalah $360^\\circ$. Nilai $420^\\circ - 360^\\circ = 60^\\circ$, sehingga kedua sudut berada di posisi yang sama."
+            },
+            {
+              "id": "card_2",
+              "statement": "Sudut $-120^\\circ$ koterminal (memiliki posisi yang sama) dengan sudut $240^\\circ$.",
+              "isTrue": true,
+              "explanation": "Untuk mencari sudut positif dari sudut negatif, tambahkan $360^\\circ$. $-120^\\circ + 360^\\circ = 240^\\circ$. Posisi keduanya sama."
+            },
+            {
+              "id": "card_3",
+              "statement": "Sudut $750^\\circ$ koterminal dengan sudut $60^\\circ$.",
+              "isTrue": false,
+              "explanation": "Kita kurangi dengan kelipatan $360^\\circ$. Dua putaran adalah $720^\\circ$. Maka, $750^\\circ - 720^\\circ = 30^\\circ$, bukan $60^\\circ$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Sudut $405^\\circ$ koterminal dengan sudut $45^\\circ$.",
+              "isTrue": true,
+              "explanation": "Dengan mengurangi satu putaran penuh: $405^\\circ - 360^\\circ = 45^\\circ$. Kedua sudut ini koterminal."
+            },
+            {
+              "id": "card_5",
+              "statement": "Sudut $-60^\\circ$ koterminal dengan sudut $320^\\circ$.",
+              "isTrue": false,
+              "explanation": "Untuk mengetahui posisinya dalam sudut positif, tambahkan $360^\\circ$. $-60^\\circ + 360^\\circ = 300^\\circ$, bukan $320^\\circ$."
+            }
+          ]
+        },
+        {
+          "id": "sudut-lebih-360-nilai",
+          "title": "Sudut Lebih dari 360° (Nilai Fungsi)",
+          "description": "Menghitung nilai fungsi trigonometri untuk sudut yang lebih besar dari 360°.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Nilai dari $\\sin 420^\\circ = \\frac{1}{2}$.",
+              "isTrue": false,
+              "explanation": "Sudut $420^\\circ$ sama posisinya dengan $60^\\circ$ (karena $420^\\circ - 360^\\circ = 60^\\circ$). Nilai dari $\\sin 60^\\circ$ adalah $\\frac{1}{2}\\sqrt{3}$, bukan $\\frac{1}{2}$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Nilai dari $\\cos 390^\\circ = \\frac{1}{2}\\sqrt{3}$.",
+              "isTrue": true,
+              "explanation": "Sudut $390^\\circ$ ekivalen dengan $30^\\circ$ ($390^\\circ - 360^\\circ = 30^\\circ$). Nilai dari $\\cos 30^\\circ$ adalah $\\frac{1}{2}\\sqrt{3}$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Nilai dari $\\tan 765^\\circ = 1$.",
+              "isTrue": true,
+              "explanation": "Kurangi dengan kelipatan $360^\\circ$, yaitu $720^\\circ$. $765^\\circ - 720^\\circ = 45^\\circ$. Nilai dari $\\tan 45^\\circ$ adalah $1$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Nilai dari $\\sin 405^\\circ = -\\frac{1}{2}\\sqrt{2}$.",
+              "isTrue": false,
+              "explanation": "Sudut $405^\\circ$ ekivalen dengan $45^\\circ$ di Kuadran I ($405^\\circ - 360^\\circ = 45^\\circ$). Di Kuadran I, nilai sinus positif, sehingga seharusnya $\\frac{1}{2}\\sqrt{2}$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Nilai dari $\\cos 780^\\circ = \\frac{1}{2}$.",
+              "isTrue": true,
+              "explanation": "Sudut $780^\\circ$ dikurangi dua putaran penuh ($720^\\circ$) bersisa $60^\\circ$. Nilai dari $\\cos 60^\\circ$ adalah $\\frac{1}{2}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "logaritma-lanjutan",
+      "title": "Fungsi, Persamaan dan Pertidaksamaan Logaritma",
+      "description": "Materi matematika tentang fungsi, persamaan dan pertidaksamaan logaritma.",
+      "decks": [
+        {
+          "id": "definisi-logaritma",
+          "title": "1. Definisi Logaritma",
+          "description": "Memahami konsep dasar dan definisi dari operasi matematika logaritma.",
+          "category": "Matematika",
+          "difficulty": "Mudah",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "$\\log_{3}{9}=2$",
+              "isTrue": true,
+              "explanation": "Berdasarkan definisi logaritma, $3^2 = 9$, maka pernyataan tersebut benar."
+            },
+            {
+              "id": "card_2",
+              "statement": "$\\log_{2}{8}=4$",
+              "isTrue": false,
+              "explanation": "Karena $2^3 = 8$, seharusnya $\\log_{2}{8}=3$, bukan 4."
+            },
+            {
+              "id": "card_3",
+              "statement": "$\\log_{5}{1}=0$",
+              "isTrue": true,
+              "explanation": "Bilangan apapun (selain 0) yang dipangkatkan 0 hasilnya 1, yaitu $5^0 = 1$. Jadi $\\log_{5}{1}=0$."
+            },
+            {
+              "id": "card_4",
+              "statement": "$\\log_{10}{100}=2$",
+              "isTrue": true,
+              "explanation": "Karena $10^2 = 100$, maka nilai logaritmanya adalah 2."
+            },
+            {
+              "id": "card_5",
+              "statement": "$\\log_{4}{2}=2$",
+              "isTrue": false,
+              "explanation": "Karena $\\sqrt{4} = 4^{\\frac{1}{2}} = 2$, seharusnya $\\log_{4}{2}=\\frac{1}{2}$, bukan 2."
+            }
+          ]
+        },
+        {
+          "id": "sifat-logaritma",
+          "title": "2. Sifat Logaritma",
+          "description": "Penerapan sifat-sifat operasi logaritma seperti penjumlahan, pengurangan, dan perpangkatan numerus.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "$\\log_{2}{3}+\\log_{2}{5}=\\log_{2}{7}$",
+              "isTrue": false,
+              "explanation": "Sifat penjumlahan logaritma mengalikan numerusnya: $\\log_{2}{(3 \\times 5)} = \\log_{2}{15}$, bukan dijumlahkan."
+            },
+            {
+              "id": "card_2",
+              "statement": "$\\log_{2}{3}+\\log_{2}{5}=\\log_{2}{15}$",
+              "isTrue": true,
+              "explanation": "Menggunakan sifat penjumlahan logaritma, basis yang sama membuat numerus dikalikan: $3 \\times 5 = 15$."
+            },
+            {
+              "id": "card_3",
+              "statement": "$\\log_{3}{10}-\\log_{3}{2}=\\log_{3}{5}$",
+              "isTrue": true,
+              "explanation": "Menggunakan sifat pengurangan logaritma, numerusnya dibagi: $10 \\div 2 = 5$."
+            },
+            {
+              "id": "card_4",
+              "statement": "$2\\log_{5}{3}=\\log_{5}{9}$",
+              "isTrue": true,
+              "explanation": "Koefisien di depan logaritma menjadi pangkat numerus: $\\log_{5}{(3^2)} = \\log_{5}{9}$."
+            },
+            {
+              "id": "card_5",
+              "statement": "$\\log_{2}{8}-\\log_{2}{4}=\\log_{2}{4}$",
+              "isTrue": false,
+              "explanation": "Berdasarkan sifat pengurangan logaritma, numerus dibagi: $8 \\div 4 = 2$. Seharusnya $\\log_{2}{2}$ (atau bernilai 1)."
+            }
+          ]
+        },
+        {
+          "id": "nilai-fungsi-logaritma",
+          "title": "3. Nilai Fungsi logaritma",
+          "description": "Menentukan hasil atau nilai dari suatu fungsi logaritma dengan substitusi variabel.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Jika $f(x)=\\log_{3}{x+3}$, maka nilai $f(6)=2$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=6$, $f(6)=\\log_{3}{(6+3)}=\\log_{3}{9}=2$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Jika $f(x)=\\log_{2}{x}$, maka nilai $f(8)=4$",
+              "isTrue": false,
+              "explanation": "Substitusi $x=8$, $f(8)=\\log_{2}{8}=3$, bukan 4."
+            },
+            {
+              "id": "card_3",
+              "statement": "Jika $f(x)=\\log_{5}{x-1}$, maka nilai $f(26)=2$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=26$, $f(26)=\\log_{5}{(26-1)}=\\log_{5}{25}=2$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Jika $f(x)=\\log_{10}{2x}$, maka nilai $f(5)=1$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=5$, $f(5)=\\log_{10}{(2 \\times 5)}=\\log_{10}{10}=1$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Jika $f(x)=\\log_{2}{x^2}$, maka nilai $f(4)=3$",
+              "isTrue": false,
+              "explanation": "Substitusi $x=4$, $f(4)=\\log_{2}{(4^2)}=\\log_{2}{16}=4$, bukan 3."
+            }
+          ]
+        },
+        {
+          "id": "fungsi-naik-turun-logaritma",
+          "title": "4. Fungsi Naik Turun Logaritma",
+          "description": "Menganalisis apakah suatu fungsi logaritma termasuk fungsi monoton naik atau turun berdasarkan basisnya.",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Fungsi $f(x) = \\log_{\\frac{1}{2}}{3x-1}$ adalah fungsi turun",
+              "isTrue": true,
+              "explanation": "Fungsi logaritma dengan basis $0 < a < 1$ (seperti 1/2) merupakan fungsi monoton turun."
+            },
+            {
+              "id": "card_2",
+              "statement": "Fungsi $f(x) = \\log_{2}{x+5}$ adalah fungsi turun",
+              "isTrue": false,
+              "explanation": "Basisnya adalah 2 ($a > 1$), sehingga $f(x)$ merupakan fungsi monoton naik, bukan turun."
+            },
+            {
+              "id": "card_3",
+              "statement": "Fungsi $f(x) = \\log_{3}{2x}$ adalah fungsi naik",
+              "isTrue": true,
+              "explanation": "Fungsi logaritma dengan basis $a > 1$ (seperti 3) merupakan fungsi monoton naik."
+            },
+            {
+              "id": "card_4",
+              "statement": "Fungsi $f(x) = \\log_{0.5}{x}$ adalah fungsi naik",
+              "isTrue": false,
+              "explanation": "Basis $0.5$ berada di antara 0 dan 1, sehingga ini adalah fungsi monoton turun."
+            },
+            {
+              "id": "card_5",
+              "statement": "Fungsi $f(x) = \\log_{\\frac{1}{3}}{x}$ adalah fungsi turun",
+              "isTrue": true,
+              "explanation": "Basis $1/3$ memenuhi syarat $0 < a < 1$, yang berarti kurvanya merupakan fungsi monoton turun."
+            }
+          ]
+        },
+        {
+          "id": "persamaan-logaritma-dasar",
+          "title": "5. Persamaan logaritma dasar",
+          "description": "Menyelesaikan nilai variabel x dari persamaan logaritma dasar.",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Jika $\\log_{2}{2x+1} = \\log_{2}{x+2}$ maka $x=1$",
+              "isTrue": true,
+              "explanation": "Karena basisnya sama, kita samakan numerusnya: $2x+1 = x+2 \\Rightarrow x = 1$. Syarat numerus juga terpenuhi ($>0$)."
+            },
+            {
+              "id": "card_2",
+              "statement": "Jika $\\log_{3}{x-1} = \\log_{3}{2x-5}$ maka $x=4$",
+              "isTrue": true,
+              "explanation": "Samakan numerus: $x-1 = 2x-5 \\Rightarrow x = 4$. Substitusi x=4 membuat numerus positif (3 dan 3)."
+            },
+            {
+              "id": "card_3",
+              "statement": "Jika $\\log_{5}{3x} = \\log_{5}{x+4}$ maka $x=1$",
+              "isTrue": false,
+              "explanation": "Samakan numerus: $3x = x+4 \\Rightarrow 2x = 4 \\Rightarrow x=2$, bukan 1."
+            },
+            {
+              "id": "card_4",
+              "statement": "Jika $\\log_{10}{x} = 2$ maka $x=100$",
+              "isTrue": true,
+              "explanation": "Berdasarkan definisi logaritma, $x = 10^2 = 100$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Jika $\\log_{2}{x+3} = 3$ maka $x=5$",
+              "isTrue": true,
+              "explanation": "Ubah ke bentuk eksponen: $x+3 = 2^3 \\Rightarrow x+3 = 8 \\Rightarrow x = 5$."
+            }
+          ]
+        },
+        {
+          "id": "pertidaksamaan-logaritma-dasar",
+          "title": "6. Pertidaksamaan logaritma dasar",
+          "description": "Menentukan himpunan penyelesaian variabel x dari pertidaksamaan logaritma dasar.",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Dari pertidaksamaan $\\log_{2}{3x-1}>\\log_{2}{x+1}$, penyelesaiannya adalah $x>1$",
+              "isTrue": true,
+              "explanation": "Basis 2 (>1), tanda tetap. $3x-1 > x+1 \\Rightarrow 2x > 2 \\Rightarrow x>1$. Syarat numerus: $x>1/3$ dan $x>-1$. Irisannya adalah $x>1$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Penyelesaian dari $\\log_{3}{x} < \\log_{3}{5}$ dengan syarat numerus $x>0$ adalah $x < 5$",
+              "isTrue": false,
+              "explanation": "Penulisan lebih tepat untuk selang akhirnya harus diiriskan dengan syarat numerus, sehingga harus ditulis $0 < x < 5$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Penyelesaian $\\log_{\\frac{1}{2}}{x} > \\log_{\\frac{1}{2}}{4}$ adalah $x > 4$",
+              "isTrue": false,
+              "explanation": "Karena basisnya antara 0 dan 1, tanda ketaksamaan dibalik: $x < 4$. Irisan dengan syarat numerus $x>0$ adalah $0 < x < 4$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Penyelesaian $\\log_{2}{x-2} > 1$ adalah $x > 4$",
+              "isTrue": true,
+              "explanation": "$\\log_{2}{x-2} > \\log_{2}{2} \\Rightarrow x-2 > 2 \\Rightarrow x > 4$. Syarat numerus $x-2>0 \\Rightarrow x>2$. Irisannya $x > 4$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Penyelesaian $\\log_{5}{2x} \\ge \\log_{5}{x+3}$ adalah $x \\ge 3$",
+              "isTrue": true,
+              "explanation": "Basis 5 (>1), maka tanda tetap: $2x \\ge x+3 \\Rightarrow x \\ge 3$. Syarat numerus $x>0$ dan $x>-3$. Irisannya tetap $x \\ge 3$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eksponen-dasar",
+      "title": "Fungsi, Persamaan dan Pertidaksamaan Eksponen",
+      "description": "Materi matematika tentang definisi, sifat, fungsi, persamaan dan pertidaksamaan eksponen.",
+      "decks": [
+        {
+          "id": "definisi-eksponen",
+          "title": "1. Definisi Eksponen",
+          "description": "Memahami konsep dasar dan definisi dari operasi perpangkatan (eksponen).",
+          "category": "Matematika",
+          "difficulty": "Mudah",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "$3^4 = 12$",
+              "isTrue": false,
+              "explanation": "Definisi eksponen $3^4$ berarti $3 \\times 3 \\times 3 \\times 3 = 81$, bukan $3 \\times 4 = 12$."
+            },
+            {
+              "id": "card_2",
+              "statement": "$2^5 = 32$",
+              "isTrue": true,
+              "explanation": "Berdasarkan definisi, $2^5$ adalah $2 \\times 2 \\times 2 \\times 2 \\times 2 = 32$. Pernyataan ini benar."
+            },
+            {
+              "id": "card_3",
+              "statement": "$5^3 = 15$",
+              "isTrue": false,
+              "explanation": "Nilai dari $5^3$ adalah $5 \\times 5 \\times 5 = 125$, bukan 15."
+            },
+            {
+              "id": "card_4",
+              "statement": "$10^0 = 1$",
+              "isTrue": true,
+              "explanation": "Sesuai definisi eksponen, setiap bilangan riil bukan nol yang dipangkatkan 0 hasilnya adalah 1."
+            },
+            {
+              "id": "card_5",
+              "statement": "$4^3 = 64$",
+              "isTrue": true,
+              "explanation": "Berdasarkan definisi, $4^3$ adalah $4 \\times 4 \\times 4 = 64$. Pernyataan ini benar."
+            }
+          ]
+        },
+        {
+          "id": "sifat-eksponen",
+          "title": "2. Sifat Eksponen",
+          "description": "Penerapan sifat-sifat operasi eksponen seperti penjumlahan pangkat, pengurangan, pangkat negatif, dan perpangkatan.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "$2^{-2} = \\frac{1}{4}$",
+              "isTrue": true,
+              "explanation": "Berdasarkan sifat pangkat negatif, $a^{-n} = \\frac{1}{a^n}$. Maka $2^{-2} = \\frac{1}{2^2} = \\frac{1}{4}$."
+            },
+            {
+              "id": "card_2",
+              "statement": "$(2^3)^2 = 2^6$",
+              "isTrue": true,
+              "explanation": "Berdasarkan sifat pangkat dipangkatkan, pangkatnya dikalikan: $3 \\times 2 = 6$. Maka hasilnya $2^6$."
+            },
+            {
+              "id": "card_3",
+              "statement": "$2^3 \\times 2^4 = 2^{12}$",
+              "isTrue": false,
+              "explanation": "Berdasarkan sifat perkalian eksponen dengan basis yang sama, pangkatnya dijumlahkan: $3 + 4 = 7$. Seharusnya $2^7$, bukan $2^{12}$."
+            },
+            {
+              "id": "card_4",
+              "statement": "$\\frac{3^5}{3^2} = 3^3$",
+              "isTrue": true,
+              "explanation": "Berdasarkan sifat pembagian eksponen dengan basis sama, pangkatnya dikurangkan: $5 - 2 = 3$. Hasilnya $3^3$."
+            },
+            {
+              "id": "card_5",
+              "statement": "$5^2 \\times 5^3 = 25^5$",
+              "isTrue": false,
+              "explanation": "Basisnya tetap sama. Pangkatnya dijumlahkan menjadi $5^{2+3} = 5^5$, bukan $25^5$."
+            }
+          ]
+        },
+        {
+          "id": "nilai-fungsi-eksponen",
+          "title": "3. Nilai Fungsi Eksponen",
+          "description": "Menentukan hasil atau nilai dari suatu fungsi eksponen dengan substitusi variabel.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Jika $f(x)=3^{2x}$, maka nilai $f(2)=81$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=2$, maka $f(2) = 3^{2(2)} = 3^4 = 81$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Jika $f(x)=2^{x+1}$, maka nilai $f(3)=16$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=3$, maka $f(3) = 2^{3+1} = 2^4 = 16$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Jika $f(x)=5^{x-2}$, maka nilai $f(4)=10$",
+              "isTrue": false,
+              "explanation": "Substitusi $x=4$, maka $f(4) = 5^{4-2} = 5^2 = 25$, bukan 10."
+            },
+            {
+              "id": "card_4",
+              "statement": "Jika $f(x)=\\left(\\frac{1}{2}\\right)^x$, maka nilai $f(-2)=4$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=-2$, maka $\\left(\\frac{1}{2}\\right)^{-2} = 2^2 = 4$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Jika $f(x)=4^x$, maka nilai $f\\left(\\frac{1}{2}\\right)=2$",
+              "isTrue": true,
+              "explanation": "Substitusi $x=\\frac{1}{2}$, maka $4^{\\frac{1}{2}} = \\sqrt{4} = 2$."
+            }
+          ]
+        },
+        {
+          "id": "fungsi-naik-turun-eksponen",
+          "title": "4. Fungsi Naik Turun Eksponen",
+          "description": "Menganalisis apakah suatu fungsi eksponen termasuk fungsi monoton naik atau turun berdasarkan basisnya.",
+          "category": "Matematika",
+          "difficulty": "Sedang",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Fungsi $f(x) = \\left(\\frac{1}{2}\\right)^x$ adalah fungsi naik",
+              "isTrue": false,
+              "explanation": "Karena basisnya $\\frac{1}{2}$ (berada di antara 0 dan 1), maka fungsi tersebut adalah fungsi monoton turun, bukan naik."
+            },
+            {
+              "id": "card_2",
+              "statement": "Fungsi $f(x) = 3^x$ adalah fungsi naik",
+              "isTrue": true,
+              "explanation": "Karena basisnya 3 (lebih besar dari 1), maka kurva fungsinya akan terus naik (monoton naik)."
+            },
+            {
+              "id": "card_3",
+              "statement": "Fungsi $f(x) = 2^{-x}$ adalah fungsi naik",
+              "isTrue": false,
+              "explanation": "Bentuk $2^{-x}$ sama dengan $\\left(\\frac{1}{2}\\right)^x$. Karena basisnya kurang dari 1, ini adalah fungsi turun."
+            },
+            {
+              "id": "card_4",
+              "statement": "Fungsi $f(x) = \\left(\\frac{5}{2}\\right)^x$ adalah fungsi naik",
+              "isTrue": true,
+              "explanation": "Basisnya adalah $\\frac{5}{2}$ atau 2.5. Karena basis $> 1$, fungsi ini merupakan fungsi monoton naik."
+            },
+            {
+              "id": "card_5",
+              "statement": "Fungsi $f(x) = 0.8^x$ adalah fungsi turun",
+              "isTrue": true,
+              "explanation": "Basisnya adalah 0.8 ($0 < a < 1$), sehingga grafiknya akan selalu menurun seiring bertambahnya nilai x."
+            }
+          ]
+        },
+        {
+          "id": "persamaan-eksponen-dasar",
+          "title": "5. Persamaan Eksponen Dasar",
+          "description": "Menyelesaikan nilai variabel x dari persamaan eksponen dasar.",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Jika $3^x = 9^2$ maka $x=2$",
+              "isTrue": false,
+              "explanation": "Ubah basis 9 menjadi 3. $3^x = (3^2)^2 = 3^4$. Maka nilai $x=4$, bukan 2."
+            },
+            {
+              "id": "card_2",
+              "statement": "Jika $2^{x-1} = 8$ maka $x=4$",
+              "isTrue": true,
+              "explanation": "Ubah 8 menjadi $2^3$. Maka $2^{x-1} = 2^3 \\Rightarrow x-1 = 3 \\Rightarrow x = 4$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Jika $5^{2x} = 25$ maka $x=2$",
+              "isTrue": false,
+              "explanation": "Ubah 25 menjadi $5^2$. Maka $5^{2x} = 5^2 \\Rightarrow 2x = 2 \\Rightarrow x = 1$, bukan 2."
+            },
+            {
+              "id": "card_4",
+              "statement": "Jika $4^x = 2^{x+2}$ maka $x=2$",
+              "isTrue": true,
+              "explanation": "Ubah basis 4 menjadi 2. $(2^2)^x = 2^{x+2} \\Rightarrow 2x = x+2 \\Rightarrow x = 2$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Jika $3^{x+1} = 1$ maka $x=0$",
+              "isTrue": false,
+              "explanation": "Ingat bahwa $1 = 3^0$. Maka $3^{x+1} = 3^0 \\Rightarrow x+1 = 0 \\Rightarrow x = -1$, bukan 0."
+            }
+          ]
+        },
+        {
+          "id": "pertidaksamaan-eksponen-dasar",
+          "title": "6. Pertidaksamaan Eksponen Dasar",
+          "description": "Menentukan himpunan penyelesaian variabel x dari pertidaksamaan eksponen dasar.",
+          "category": "Matematika",
+          "difficulty": "Sulit",
+          "cards": [
+            {
+              "id": "card_1",
+              "statement": "Penyelesaian dari $4^x > 4$ adalah $x > 1$",
+              "isTrue": true,
+              "explanation": "Karena $4 = 4^1$ dan basisnya $> 1$, maka tanda tetap: $x > 1$."
+            },
+            {
+              "id": "card_2",
+              "statement": "Penyelesaian dari $2^{2x} < 8$ adalah $x < \\frac{3}{2}$",
+              "isTrue": true,
+              "explanation": "Ubah 8 menjadi $2^3$. $2^{2x} < 2^3$. Karena basis $>1$, tanda tetap: $2x < 3 \\Rightarrow x < \\frac{3}{2}$."
+            },
+            {
+              "id": "card_3",
+              "statement": "Penyelesaian dari $\\left(\\frac{1}{3}\\right)^x > \\frac{1}{9}$ adalah $x > 2$",
+              "isTrue": false,
+              "explanation": "Karena basisnya antara 0 dan 1, tanda ketaksamaan harus dibalik. $\\left(\\frac{1}{3}\\right)^x > \\left(\\frac{1}{3}\\right)^2 \\Rightarrow x < 2$."
+            },
+            {
+              "id": "card_4",
+              "statement": "Penyelesaian dari $5^{x+1} \\ge 25$ adalah $x \\ge 1$",
+              "isTrue": true,
+              "explanation": "Ubah 25 menjadi $5^2$. $5^{x+1} \\ge 5^2 \\Rightarrow x+1 \\ge 2 \\Rightarrow x \\ge 1$."
+            },
+            {
+              "id": "card_5",
+              "statement": "Penyelesaian dari $\\left(\\frac{1}{2}\\right)^{x-1} \\le \\frac{1}{8}$ adalah $x \\le 4$",
+              "isTrue": false,
+              "explanation": "Karena basis antara 0 dan 1, tanda dibalik. $\\left(\\frac{1}{2}\\right)^{x-1} \\le \\left(\\frac{1}{2}\\right)^3 \\Rightarrow x-1 \\ge 3 \\Rightarrow x \\ge 4$, bukan $\\le$."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

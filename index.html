@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>True/False Flashcard - Platform Edukasi Interaktif</title>
+  <meta name="description" content="Tingkatkan pemahaman matematika Anda secara interaktif melalui kartu belajar True/False. Dilengkapi pembahasan lengkap dan pelacakan perkembangan belajar.">
+  
+  <!-- Modern Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- KaTeX — LaTeX Math Renderer -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+    onload="window.__katexReady = true;"></script>
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/src/css/styles.css">
+</head>
+<body>
+
+  <!-- Sticky Semantic Header -->
+  <header>
+    <nav class="nav-container">
+      <div class="logo">TF FLASHCARD</div>
+      <div class="user-profile-widget" style="display: none;">
+        <span id="user-email" style="font-size: 0.9rem; font-weight: 500; color: var(--text-secondary);"></span>
+        <span id="user-score" style="font-size: 0.85rem; font-weight: 700; background-color: var(--primary-light); color: var(--primary); padding: 0.25rem 0.6rem; border-radius: 9999px;"></span>
+        <button id="logout-btn" class="btn btn-secondary btn-sm" aria-label="Keluar dari akun">Keluar</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Application Content Container -->
+  <main id="app-container">
+    
+    <!-- 1. Authentication View -->
+    <section id="view-auth" class="view-section active">
+      <div class="auth-container">
+        <div class="auth-card glass-panel">
+          <div class="auth-header">
+            <h1>Selamat Datang</h1>
+            <p>Masuk untuk melacak progres belajar matematika Anda.</p>
+          </div>
+          
+          <!-- Auth tab toggles -->
+          <div class="auth-tabs" role="tablist">
+            <button id="tab-login" class="auth-tab-btn active" role="tab" aria-selected="true" aria-controls="auth-form">Masuk</button>
+            <button id="tab-register" class="auth-tab-btn" role="tab" aria-selected="false" aria-controls="auth-form">Daftar Baru</button>
+          </div>
+
+          <!-- Auth error message container -->
+          <div id="auth-error" class="auth-error" role="alert"></div>
+
+          <!-- Credentials input form -->
+          <form id="auth-form">
+            <div class="form-group">
+              <label for="auth-email" class="form-label">Alamat Email</label>
+              <input type="email" id="auth-email" class="form-input" autocomplete="username" placeholder="nama@email.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="auth-password" class="form-label">Password</label>
+              <input type="password" id="auth-password" class="form-input" autocomplete="current-password" placeholder="••••••••" required>
+            </div>
+
+            <button type="button" id="auth-submit-btn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Masuk</button>
+          </form>
+
+          <!-- Alternative Auth OAuth -->
+          <div class="auth-divider">
+            <span>atau masuk dengan</span>
+          </div>
+
+          <button id="google-btn" class="btn btn-google" style="width: 100%; gap: 0.75rem;">
+            <!-- Simple clean inline Google G Logo SVG -->
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" style="display: block;">
+              <path fill="#4285F4" d="M17.64 9.2c0-.63-.06-1.25-.16-1.84H9v3.47h4.84c-.21 1.12-.84 2.07-1.8 2.72v2.24h2.9c1.7-1.57 2.7-3.88 2.7-6.6z"/>
+              <path fill="#34A853" d="M9 18c2.43 0 4.47-.8 5.96-2.2l-2.9-2.24c-.8.54-1.84.87-3.06.87-2.35 0-4.33-1.58-5.04-3.71H.94v2.3C2.42 16.03 5.48 18 9 18z"/>
+              <path fill="#FBBC05" d="M3.96 10.72A5.4 5.4 0 0 1 3.6 9c0-.6.1-1.17.36-1.72v-2.3H.94A8.99 8.99 0 0 0 0 9c0 1.54.39 3.03 1.08 4.35l2.88-2.63z"/>
+              <path fill="#EA4335" d="M9 3.58c1.32 0 2.5.45 3.44 1.35L15 2.4A8.99 8.99 0 0 0 9 0C5.48 0 2.42 1.97.94 4.98l2.88 2.63c.7-2.13 2.7-3.71 5.06-3.71z"/>
+            </svg>
+            Google OAuth
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Loading View -->
+    <section id="view-loading" class="view-section">
+      <div class="loading-container">
+        <div class="loading-card glass-panel">
+          <div class="loading-spinner">
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+            <div class="spinner-ring"></div>
+          </div>
+          <h2 class="loading-title">Memuat Latihan...</h2>
+          <p class="loading-subtitle">Menyiapkan materi belajar untuk Anda</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Dashboard View -->
+    <section id="view-dashboard" class="view-section">
+      <div style="margin-bottom: 2rem;">
+        <h1>Materi Flashcard</h1>
+        <p>Pilih topik di bawah ini untuk memulai sesi belajar mandiri Anda.</p>
+      </div>
+      
+      <!-- Grid container dynamically populated -->
+      <div id="dashboard-grid" class="dashboard-grid"></div>
+    </section>
+
+    <!-- Admin View -->
+    <section id="view-admin" class="view-section">
+      <div class="admin-container">
+        <div class="admin-header">
+          <div>
+            <h1>Panel Admin</h1>
+            <p>Riwayat skor per sesi pengerjaan flashcard siswa.</p>
+          </div>
+          <button id="admin-refresh-btn" class="btn btn-secondary btn-sm" type="button">Refresh</button>
+        </div>
+
+        <div class="admin-table-panel glass-panel">
+          <div id="admin-empty-state" class="admin-empty-state">Belum ada sesi pengerjaan yang tersimpan.</div>
+          <div class="admin-table-scroll" aria-live="polite">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Email Siswa</th>
+                  <th>Materi</th>
+                  <th>Skor</th>
+                  <th>Benar</th>
+                  <th>Durasi</th>
+                  <th>Tanggal</th>
+                </tr>
+              </thead>
+              <tbody id="admin-session-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Study Session View -->
+    <section id="view-study" class="view-section">
+      <div class="study-container">
+        
+        <!-- Header details and progress -->
+        <div class="study-header">
+          <div>
+            <h2 id="deck-title" style="margin-bottom: 0.25rem;">Judul Dek</h2>
+            <span id="deck-difficulty" style="font-size: 0.8rem; font-weight: 700; color: var(--primary);"></span>
+          </div>
+          
+          <div id="streak-count" class="streak-indicator" style="display: none;">
+            <!-- Fire Icon SVG -->
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.687 9.948c-.689-1.637-2.22-3.185-3.613-4.228C12.564 4.542 10.992 3 9 3c-.702 0-1.374.327-1.785.877-.52.698-.444 1.631-.194 2.45.679 2.229 1.482 4.195-2.072 6.58C3.89 13.619 3 15.342 3 17.5c0 4.135 3.365 7.5 7.5 7.5s7.5-3.365 7.5-7.5c0-3.04-1.954-5.922-3.13-7.552z"/>
+            </svg>
+            Streak: 0
+          </div>
+        </div>
+
+        <!-- Progress Tracker bar -->
+        <div class="progress-container" style="width: 100%; margin: 0 0 1.5rem 0;">
+          <div class="progress-bar-bg">
+            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+          </div>
+          <div id="progress-text" style="font-size: 0.8rem; text-align: right; margin-top: 0.4rem; font-weight: 600; color: var(--text-secondary);"></div>
+        </div>
+
+        <!-- 3D Card Area -->
+        <div class="flashcard-wrapper">
+          <div id="card-element" class="flashcard" tabIndex="0">
+            
+            <!-- Card Front face: Question -->
+            <div class="card-face card-front">
+              <div id="card-statement" class="card-content-statement">Pernyataan Matematika</div>
+              <span class="card-instruction">Tekan / Klik untuk Menjawab</span>
+            </div>
+
+            <!-- Card Back face: Answer / Explanation -->
+            <div class="card-face card-back">
+              <div id="feedback-overlay" class="feedback-overlay">
+                <div id="feedback-status" class="feedback-status">Correct!</div>
+                <div id="card-explanation" class="feedback-explanation">Pembahasan...</div>
+              </div>
+              <span class="card-instruction">Tekan Space / Klik Lanjut</span>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Study controls underneath the card -->
+        <div class="study-controls">
+          <button id="btn-false" class="btn btn-false" aria-label="Jawab Salah">SALAH</button>
+          <button id="btn-true" class="btn btn-true" aria-label="Jawab Benar">BENAR</button>
+          <button id="btn-next" class="btn btn-primary" style="display: none; padding: 1rem 2.5rem; border-radius: var(--radius-md);" aria-label="Lanjut ke kartu berikutnya">LANJUT</button>
+        </div>
+
+        <!-- Accessibility keyboard hints footer -->
+        <div class="keyboard-hints">
+          <span><span class="key-badge">←</span> Salah</span>
+          <span><span class="key-badge">→</span> Benar</span>
+          <span><span class="key-badge">Spasi</span> Putar Kartu</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. Session Summary View -->
+    <section id="view-summary" class="view-section">
+      <div class="summary-container glass-panel">
+        <h1 id="summary-title">Sesi Selesai!</h1>
+        <p>Berikut hasil belajar Anda dalam sesi ini:</p>
+
+        <!-- Offline / Sync Warning Banner -->
+        <div id="summary-sync-warning" style="display: none; margin: 1.5rem 0 0 0; text-align: left; background-color: var(--error-light); border: 1px solid var(--error); color: var(--error-text); padding: 0.75rem 1rem; border-radius: var(--radius-sm); font-size: 0.9rem; line-height: 1.4;">
+          <strong>Peringatan:</strong> Gagal menyimpan hasil ke server. Nilai terbaik Anda tetap tersimpan di browser secara lokal, namun sesi ini tidak tercatat di cloud/admin.
+        </div>
+        
+        <!-- Score Circular Badge -->
+        <div class="summary-score-circle">
+          <span id="summary-percentage" class="summary-percentage">0%</span>
+          <span id="summary-fraction" class="summary-fraction">0 / 0 Benar</span>
+        </div>
+
+        <!-- Summary Stats grid -->
+        <div class="summary-stat-row">
+          <div class="summary-stat-box">
+            <div id="summary-streak" class="summary-stat-value">0</div>
+            <div class="summary-stat-label">Max Streak</div>
+          </div>
+          <div class="summary-stat-box">
+            <div id="summary-total-time" class="summary-stat-value">0s</div>
+            <div class="summary-stat-label">Total Durasi</div>
+          </div>
+        </div>
+
+        <h2 style="font-size: 1.15rem; margin-top: 2rem; margin-bottom: 1rem; text-align: left; border-bottom: 1px solid var(--card-border); padding-bottom: 0.5rem;">
+          Tinjauan Hasil & Pembahasan
+        </h2>
+        
+        <!-- List container of detailed card answers -->
+        <div id="summary-answers-list" style="text-align: left;"></div>
+
+        <button id="btn-back-dashboard" class="btn btn-primary" style="margin-top: 2rem; width: 100%;">Kembali ke Dashboard</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modern dialogue modal overlay for detailed reviews -->
+  <dialog id="explanation-dialog">
+    <div id="dialog-explanation-text"></div>
+    <button id="dialog-close-btn" class="btn btn-primary" style="margin-top: 1.5rem; width: 100%;">Tutup Pembahasan</button>
+  </dialog>
+
+  <!-- Semantic Footer -->
+  <footer>
+    <p>&copy; 2026 True/False Flashcard Educational Platform. Dibuat sebagai alat bantu belajar akademis.</p>
+  </footer>
+
+  <!-- App Main Entry Module -->
+  <script type="module" src="/src/js/app.js"></script>
+</body>
+</html>
